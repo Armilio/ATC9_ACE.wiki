@@ -51,6 +51,9 @@ Questi dati sono rispettivamente: la classe, l'inventario comune di fazione, la 
 
 > La classe del side opposto e l'inventario comune del side opposto sono stati aggiunti per una richiesta che era ancora in dubbio: permettere per esempio ad un giocatore BLU di raccogliere armi ROSSE purchè la classe ed il livello siano equivalenti o inferiori. Da solamente questo script non si evince però attualmente il sistema lo prevede.
 
+
+***
+
 **Le maggiori difficoltà**
 
 Io ritengo questo sistema molto semplice e snello, l'unica pecca è la difficoltà di reperibilità delle stringhe dalle stringtables. Che tutto sommato non è tanto la difficoltà nel recuperarle ma il tempo richiesto per trovare l'.xml corretto e cercare la corretta stringa tra migliaia e migliaia di altre. E' più un fastidio che altro.
@@ -70,7 +73,9 @@ Per testare semplicemente si crea la stringa che volete provare e nella console 
 Esempio:
 `"str_b_helipilot_f0" call BIS_fnc_localize`
 
-Semmai dovrete recarvi nelle stringtables, vi auguro di no, è giusto informarvi che c'è almeno una stringtable per DLC rilasciato più 3 o 4 arrivate con i grossi update tipo bootcamp o robe del genere. Che sono lunghissime e ci mettono una vita a caricare completamente per via che contengono tutte le traduzioni in 8/9 lingue della porzione di gioco a loro dedicata. E' consigliato investigare un po' la provenienza del config dell'omino interessato all'implementazione: per esempio quando ho aggiunto il "Tiratore scelto" o "Sharpshooter", è stato aggiunto con il DLC marksman per cui sarà presente solo ed esclusivamente nella stringtable di quel DLC.
+Semmai dovrete recarvi nelle stringtables, vi auguro di no, è giusto informarvi che c'è almeno una stringtable per DLC rilasciato più 3 o 4 arrivate con i grossi update tipo bootcamp o robe del genere. Che sono lunghissime e ci mettono una vita a caricare completamente per via che contengono tutte le traduzioni in 8/9 lingue della porzione di gioco a loro dedicata.
+
+E' consigliato investigare un po' la provenienza del config dell'omino interessato all'implementazione: per esempio quando ho aggiunto il "Tiratore scelto" o "Sharpshooter", è stato aggiunto con il DLC marksman per cui sarà presente solo ed esclusivamente nella stringtable di quel DLC.
 
 Questo è tutto.
 Dismissed.
